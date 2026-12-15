@@ -9,9 +9,9 @@ export const EXPERIENCE: Experience[] = [
     logo: "/experiences/neander.png",
     link: "https://neander.ai",
     bullets: [
-      "Building something cool.",
+      "building something cool",
     ],
-    techStack: [],
+    techStack: ["coming soon"],
   },
   {
     company: "Stealth AI Startup",
