@@ -11,16 +11,7 @@ export const EXPERIENCE: Experience[] = [
     bullets: [
       "Building something cool.",
     ],
-    techStack: [
-      "TypeScript",
-      "Electron",
-      "React",
-      "Python",
-      "FastAPI",
-      "Stripe",
-      "Cloud Run",
-      "Temporal",
-    ],
+    techStack: [],
   },
   {
     company: "Stealth AI Startup",
