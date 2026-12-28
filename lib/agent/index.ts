@@ -1,4 +1,4 @@
-import { createOpenRouter } from '@openrouter/ai-sdk-provider';
+import { openai } from "@ai-sdk/openai";
 import { Agent } from "@voltagent/core";
 import {
   getAboutTool,
@@ -12,10 +12,6 @@ import {
 import { readFileSync } from "fs";
 import { join } from "path";
 
-const openrouter = createOpenRouter({
-  apiKey: process.env.OPENROUTER_API_KEY,
-});
-
 const systemPrompt = readFileSync(
   join(process.cwd(), "lib/agent/system_prompt.md"),
   "utf-8"
@@ -24,7 +20,8 @@ const systemPrompt = readFileSync(
 export const agent = new Agent({
   name: "Garv's Portfolio Assistant",
   instructions: systemPrompt,
-  model: openrouter("google/gemini-2.5-flash"),
+  // Reads OPENAI_API_KEY. Tool calling on this model requires the Responses API.
+  model: openai.responses("gpt-6.1-terra"),
   tools: [
     getAboutTool,
     getProjectsTool,
