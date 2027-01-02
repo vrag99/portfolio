@@ -13,7 +13,7 @@ export const SOCIALS: Social[] = [
   },
   {
     title: "Twitter",
-    link: "https://twitter.com/vu1k4n_",
+    link: "https://twitter.com/infinitismm",
     icon: "twitter",
   },
   {
